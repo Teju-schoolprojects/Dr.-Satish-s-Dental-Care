@@ -1,0 +1,12 @@
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary files
+*.log
+*.tmp
+
+# Custom gitignore rules for local screenshots
+Screenshot*.png

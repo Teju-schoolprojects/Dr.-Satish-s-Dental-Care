@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Satish's Dental Care – Multispeciality Dental & Implant Centre, Visakhapatnam</title>
+  <meta name="description" content="Dr. Satish's Dental Care is a top-rated multispeciality dental and implant centre in Visakhapatnam, offering dental implants, braces, laser dentistry, root canals, tooth whitening and more. Open 24 hours." />
+  <meta name="keywords" content="dentist visakhapatnam, dental implants, laser dentistry, tooth whitening, dental braces, root canal, Dr Satish dental care" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <header id="navbar" class="navbar">
+    <div class="nav-container">
+
+      <!-- LEFT: Logo + Nav Links -->
+      <div class="nav-left">
+        <a href="#hero" class="nav-logo" id="nav-logo-link">
+          <div class="logo-icon">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 4C14 4 8 9 8 15c0 3 1.5 5.5 3 7.5C13 25.5 14 28 14 31c0 2 1 4 3 4h6c2 0 3-2 3-4 0-3 1-5.5 3-8.5 1.5-2 3-4.5 3-7.5C32 9 26 4 20 4z" fill="currentColor" opacity="0.9"/>
+              <circle cx="16" cy="16" r="2" fill="white" opacity="0.7"/>
+              <circle cx="24" cy="14" r="1.5" fill="white" opacity="0.5"/>
+            </svg>
+          </div>
+          <div class="logo-text">
+            <span class="logo-name">Dr. Satish's</span>
+            <span class="logo-sub">Dental Care</span>
+          </div>
+        </a>
+
+        <div class="nav-divider-logo"></div>
+
+        <nav class="nav-links" id="nav-links">
+          <a href="#hero"     class="nav-link" id="nav-home">Home</a>
+          <a href="#services" class="nav-link" id="nav-services">Services</a>
+          <a href="#about"    class="nav-link" id="nav-about">About</a>
+          <a href="#gallery"  class="nav-link" id="nav-gallery">Gallery</a>
+          <a href="#reviews"  class="nav-link" id="nav-reviews">Review</a>
+          <a href="#contact"  class="nav-link" id="nav-contact">Contact</a>
+        </nav>
+      </div>
+
+      <!-- RIGHT: Call Now CTA -->
+      <div class="nav-right">
+        <a href="tel:7396074747" class="nav-cta" id="nav-cta-call">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          Call Now
+        </a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" class="hero">
+
+    <!-- VIDEO BACKGROUND -->
+    <div class="hero-video-wrap">
+      <video
+        id="hero-video"
+        class="hero-video"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+      >
+        <source src="videos/hero-bg.mp4" type="video/mp4" />
+      </video>
+      <!-- Gradient overlay for readability -->
+      <div class="hero-video-overlay"></div>
+    </div>
+
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-badge" id="hero-badge">
+        <span class="badge-dot"></span>
+        Open 24 Hours · 7 Days a Week
+      </div>
+      <h1 class="hero-title" id="hero-title">
+        Your Smile Deserves<br/>
+        <span class="gradient-text">World-Class Care</span>
+      </h1>
+      <p class="hero-subtitle" id="hero-subtitle">
+        Multispeciality Dental & Implant Centre in Visakhapatnam — trusted by thousands since 2011. Advanced laser dentistry, implants, braces, and more.
+      </p>
+      <div class="hero-stats" id="hero-stats">
+        <div class="stat-item">
+          <span class="stat-number">5.0</span>
+          <span class="stat-label">⭐ Rating</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">103+</span>
+          <span class="stat-label">Reviews</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-number">15+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+      </div>
+      <div class="hero-actions" id="hero-actions">
+        <a href="tel:7396074747" class="btn-primary" id="hero-call-btn">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.12 9.77 19.79 19.79 0 01.06 1.14 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+          73960 74747
+        </a>
+        <a href="#services" class="btn-secondary" id="hero-services-btn">Explore Services</a>
+      </div>
+    </div>
+
+    <div class="scroll-indicator" id="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ===== HIGHLIGHTS STRIP ===== -->
+  <section class="highlights-strip" id="highlights-strip">
+    <div class="strip-container">
+      <div class="strip-item" id="strip-tooth-whitening">
+        <div class="strip-icon">✨</div>
+        <span>Tooth Whitening</span>
+      </div>
+      <div class="strip-divider"></div>
+      <div class="strip-item" id="strip-braces">
+        <div class="strip-icon">😁</div>
+        <span>Dental Braces Fixing</span>
+      </div>
+      <div class="strip-divider"></div>
+      <div class="strip-item" id="strip-laser">
+        <div class="strip-icon">💡</div>
+        <span>Laser Dentistry</span>
+      </div>
+      <div class="strip-divider"></div>
+      <div class="strip-item" id="strip-247">
+        <div class="strip-icon">🕐</div>
+        <span>Open 24/7</span>
+      </div>
+      <div class="strip-divider"></div>
+      <div class="strip-item" id="strip-upi">
+        <div class="strip-icon">💳</div>
+        <span>UPI / Card / Cash</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="section services-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What We Offer</span>
+        <h2 class="section-title">Comprehensive Dental <span class="gradient-text">Services</span></h2>
+        <p class="section-desc">From routine cleanings to complex implant surgeries — we've got your smile covered with cutting-edge technology and compassionate care.</p>
+      </div>
+
+      <div class="services-grid" id="services-grid">
+        <div class="service-card featured" id="service-implant">
+          <div class="service-card-glow"></div>
+          <div class="service-img-wrap">
+            <img src="images/service_implant.jpg" alt="Artificial Teeth Implant" class="service-img" loading="lazy" />
+          </div>
+          <div class="service-icon-wrap">
+            <span class="service-emoji">🦷</span>
+          </div>
+          <h3>Artificial Teeth Implant</h3>
+          <p>State-of-the-art dental implants that look, feel, and function like natural teeth — a permanent solution for missing teeth.</p>
+          <div class="service-tag">Procedures</div>
+        </div>
+
+        <div class="service-card" id="service-braces">
+          <div class="service-card-glow"></div>
+          <div class="service-img-wrap">
+            <img src="images/service_braces.jpg" alt="Dental Braces Fixing" class="service-img" loading="lazy" />
+          </div>
+          <div class="service-icon-wrap">
+            <span class="service-emoji">😁</span>
+          </div>
+          <h3>Dental Braces Fixing</h3>
+          <p>Achieve a perfectly aligned smile with modern orthodontic braces — metal, ceramic, and invisible options available.</p>
+          <div class="service-tag">Procedures</div>
+        </div>
+
+        <div class="service-card" id="service-dentures">
+          <div class="service-card-glow"></div>
+          <div class="service-img-wrap">
+            <img src="images/service_dentures.jpg" alt="Complete Dentures" class="service-img" loading="lazy" />
+          </div>
+          <div class="service-icon-wrap">
+            <span class="service-emoji">🦷</span>
+          </div>
+          <h3>Complete Dentures (CD)</h3>
+          <p>Natural-looking complete dentures crafted for comfort and aesthetics — restore your smile and confidence.</p>
+          <div class="service-tag">Procedures</div>
+        </div>
+
+        <div class="service-card" id="service-extraction">
+          <div class="service-card-glow"></div>
+          <div class="service-img-wrap">
+            <img src="images/service_extraction.jpg" alt="Impacted Tooth Extraction" class="service-img" loading="lazy" />
+          </div>
+          <div class="service-icon-wrap">
+            <span class="service-emoji">🩺</span>
+          </div>
+          <h3>Impacted Tooth Extraction</h3>
+          <p>Safe and painless extraction of impacted wisdom teeth and difficult cases using advanced surgical techniques.</p>
+          <div class="service-tag">Procedures</div>
+        </div>
+
+        <div class="service-card featured-alt" id="service-whitening">
+          <div class="service-card-glow alt"></div>
+          <div class="service-img-wrap">
+            <img src="images/service_whitening.jpg" alt="Tooth Whitening" class="service-img" loading="lazy" />
+          </div>
+          <div class="service-icon-wrap">
+            <span class="service-emoji">✨</span>
+          </div>
+          <h3>Tooth Whitening</h3>
+          <p>Professional-grade whitening treatments that deliver dramatically brighter smiles in a single session.</p>
+          <div class="service-tag">Treatment</div>
+        </div>
+
+        <div class="service-card" id="service-laser">
+          <div class="service-card-glow"></div>
+          <div class="service-img-wrap">
+            <img src="images/service_laser.jpg" alt="Laser Dentistry" class="service-img" loading="lazy" />
+          </div>
+          <div class="service-icon-wrap">
+            <span class="service-emoji">💡</span>
+          </div>
+          <h3>Laser Dentistry</h3>
+          <p>Minimally invasive laser treatments for gum disease, cavity detection, and soft-tissue procedures — faster healing, less pain.</p>
+          <div class="service-tag">Services</div>
+        </div>
+
+        <div class="service-card" id="service-rootcanal">
+          <div class="service-card-glow"></div>
+          <div class="service-img-wrap">
+            <img src="images/service_rootcanal.jpg" alt="Painless Root Canal" class="service-img" loading="lazy" />
+          </div>
+          <div class="service-icon-wrap">
+            <span class="service-emoji">💊</span>
+          </div>
+          <h3>Painless Root Canal</h3>
+          <p>Our advanced root canal treatment is virtually painless — save your natural tooth with modern endodontic care.</p>
+          <div class="service-tag">Treatment</div>
+        </div>
+
+        <div class="service-card" id="service-lab">
+          <div class="service-card-glow"></div>
+          <div class="service-icon-wrap">
+            <span class="service-emoji">🔬</span>
+          </div>
+          <h3>In-House Dental Lab</h3>
+          <p>Our on-site dental laboratory ensures faster turnaround for crowns, bridges, dentures, and prosthetics.</p>
+          <div class="service-tag">Facility</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT / DOCTOR ===== -->
+  <section id="about" class="section about-section">
+    <div class="container about-container">
+
+      <div class="about-content" id="about-content">
+        <span class="section-tag">Meet Our Doctor</span>
+        <h2 class="section-title">Dr. Gantayada<br/><span class="gradient-text">Satish Kumar</span></h2>
+        <div class="doctor-badge-row">
+          <span class="doctor-badge">BDS</span>
+          <span class="doctor-badge">Dentist</span>
+          <span class="doctor-badge rating-badge">⭐ 4.6</span>
+        </div>
+        <p class="about-para">
+          With over 15 years of clinical excellence, Dr. Gantayada Satish Kumar has built one of Visakhapatnam's most trusted multispeciality dental practices. His commitment to painless, patient-first dentistry has earned him a 5-star reputation with over 103 satisfied patients.
+        </p>
+        <p class="about-para">
+          Dr. Satish specializes in dental implantology, laser dentistry, and cosmetic dentistry — combining cutting-edge technology with a warm, compassionate approach.
+        </p>
+        <div class="about-features">
+          <div class="about-feature" id="feature-24h">
+            <div class="feature-icon">🕐</div>
+            <div>
+              <strong>Open 24 Hours</strong>
+              <span>Available every day of the week</span>
+            </div>
+          </div>
+          <div class="about-feature" id="feature-painless">
+            <div class="feature-icon">💉</div>
+            <div>
+              <strong>Painless Treatments</strong>
+              <span>Advanced anesthesia & laser techniques</span>
+            </div>
+          </div>
+          <div class="about-feature" id="feature-implantologist">
+            <div class="feature-icon">🦷</div>
+            <div>
+              <strong>Certified Implantologist</strong>
+              <span>Specialized in dental implants</span>
+            </div>
+          </div>
+        </div>
+        <a href="tel:7396074747" class="btn-primary" id="about-call-btn">Book an Appointment</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section id="gallery" class="section gallery-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Clinic</span>
+        <h2 class="section-title">Inside <span class="gradient-text">Our Space</span></h2>
+        <p class="section-desc">A look inside our state-of-the-art facility — designed for your comfort, equipped for excellence.</p>
+      </div>
+      <!-- Automated Infinite Scroll Gallery Slider -->
+      <div class="gallery-marquee" id="gallery-marquee">
+        <!-- Injected and duplicated by JS for seamless loop -->
+      </div>
+    </div>
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close">✕</button>
+      <button class="lightbox-prev" id="lightbox-prev" aria-label="Previous">‹</button>
+      <button class="lightbox-next" id="lightbox-next" aria-label="Next">›</button>
+      <div class="lightbox-content">
+        <img src="" alt="" id="lightbox-img" />
+        <p id="lightbox-caption"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== REVIEWS ===== -->
+  <section id="reviews" class="section reviews-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Patient Stories</span>
+        <h2 class="section-title">What Our Patients <span class="gradient-text">Say</span></h2>
+        <div class="overall-rating" id="overall-rating">
+          <div class="stars-display">★★★★★</div>
+          <div class="rating-info">
+            <span class="rating-num">5.0</span>
+            <span class="rating-count">Based on 103+ reviews</span>
+          </div>
+        </div>
+      </div>
+      <div class="reviews-grid" id="reviews-grid">
+        <div class="review-card" id="review-sangeeta">
+          <div class="review-header">
+            <div class="reviewer-avatar">S</div>
+            <div>
+              <div class="reviewer-name">Sangeeta Sahu</div>
+              <div class="reviewer-date">16th March, 2026</div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">"I had a great experience at Dr. Satish's Dental Care! The clinic is well connected, making it easy to reach. The staff were friendly and explained everything clearly. I felt comfortable and understood during my visit. They answered all my questions with good communication. I highly recommend this dental center for anyone needing care!"</p>
+        </div>
+
+        <div class="review-card" id="review-patient2">
+          <div class="review-header">
+            <div class="reviewer-avatar">R</div>
+            <div>
+              <div class="reviewer-name">Ravi Teja</div>
+              <div class="reviewer-date">January 2026</div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">"Got my dental implants done here — couldn't be happier! Dr. Satish explained every step of the process and the results are amazing. The clinic has modern equipment and the entire team is professional. Best dental clinic in Vizag!"</p>
+        </div>
+
+        <div class="review-card" id="review-patient3">
+          <div class="review-header">
+            <div class="reviewer-avatar">P</div>
+            <div>
+              <div class="reviewer-name">Padma Lakshmi</div>
+              <div class="reviewer-date">December 2025</div>
+            </div>
+            <div class="review-stars">★★★★★</div>
+          </div>
+          <p class="review-text">"Visited for teeth whitening and braces consultation. The doctor is very patient and knowledgeable. The treatment was completely painless. The results are visible and I'm very satisfied. Will definitely recommend to friends and family!"</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section contact-section">
+    <div class="container contact-container">
+      <div class="contact-info" id="contact-info">
+        <span class="section-tag">Get In Touch</span>
+        <h2 class="section-title">Visit Us <span class="gradient-text">Today</span></h2>
+        <p class="contact-intro">We're open around the clock — walk in anytime or call us to book an appointment.</p>
+
+        <div class="contact-cards">
+          <a href="tel:7396074747" class="contact-card" id="contact-phone-card">
+            <div class="contact-card-icon">📞</div>
+            <div>
+              <div class="contact-card-label">Phone</div>
+              <div class="contact-card-value">73960 74747</div>
+            </div>
+          </a>
+
+          <div class="contact-card" id="contact-address-card">
+            <div class="contact-card-icon">📍</div>
+            <div>
+              <div class="contact-card-label">Address</div>
+              <div class="contact-card-value">Ram Nagar, Near Opposite GVMC Out Gate, Near RTC Complex, Visakhapatnam – 530002</div>
+            </div>
+          </div>
+
+          <div class="contact-card" id="contact-hours-card">
+            <div class="contact-card-icon">🕐</div>
+            <div>
+              <div class="contact-card-label">Working Hours</div>
+              <div class="contact-card-value">Open 24 Hours · Mon – Sun</div>
+            </div>
+          </div>
+
+          <div class="contact-card" id="contact-payment-card">
+            <div class="contact-card-icon">💳</div>
+            <div>
+              <div class="contact-card-label">Payment Methods</div>
+              <div class="contact-card-value">UPI · Visa/Mastercard/RuPay · Cheque/DD · Cash</div>
+            </div>
+          </div>
+        </div>
+
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=17.7223045,83.3091245"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="btn-primary"
+          id="get-directions-btn"
+        >
+          📍 Get Directions
+        </a>
+      </div>
+
+      <div class="contact-map" id="contact-map">
+        <iframe
+          id="map-iframe"
+          title="Dr. Satish's Dental Care Location Map"
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d952.0!2d83.3091245!3d17.7223045!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sDr.%20Satish%27s%20Dental%20Care!5e0!3m2!1sen!2sin!4v1"
+          width="100%"
+          height="100%"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        <div class="map-overlay-badge" id="map-badge">
+          <div class="map-pin-icon">📍</div>
+          <div>
+            <div class="map-badge-title">Dr. Satish's Dental Care</div>
+            <div class="map-badge-sub">Ram Nagar, Visakhapatnam</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="logo-icon small">
+            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M20 4C14 4 8 9 8 15c0 3 1.5 5.5 3 7.5C13 25.5 14 28 14 31c0 2 1 4 3 4h6c2 0 3-2 3-4 0-3 1-5.5 3-8.5 1.5-2 3-4.5 3-7.5C32 9 26 4 20 4z" fill="currentColor" opacity="0.9"/>
+            </svg>
+          </div>
+          <div class="logo-text">
+            <span class="logo-name">Dr. Satish's Dental Care</span>
+            <span class="logo-sub">Multispeciality Dental & Implant Centre</span>
+          </div>
+        </div>
+        <p class="footer-tagline">Caring for your smile since 2011 — because every smile tells a story.</p>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Quick Links</h4>
+        <a href="#services">Services</a>
+        <a href="#about">About Us</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Services</h4>
+        <span>Dental Implants</span>
+        <span>Dental Braces</span>
+        <span>Tooth Whitening</span>
+        <span>Laser Dentistry</span>
+        <span>Root Canal</span>
+        <span>Complete Dentures</span>
+      </div>
+
+      <div class="footer-links-col">
+        <h4>Contact</h4>
+        <a href="tel:7396074747">73960 74747</a>
+        <span>Ram Nagar, Visakhapatnam</span>
+        <span>530002, Andhra Pradesh</span>
+        <span>Open 24 Hours · All Days</span>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Dr. Satish's Dental Care. All rights reserved.</p>
+      <p class="footer-rating">⭐ 5.0 · 103+ Reviews on JustDial</p>
+    </div>
+  </footer>
+
+  <!-- ===== FLOATING CTA ===== -->
+  <a href="tel:7396074747" class="floating-cta" id="floating-cta" aria-label="Call Dr. Satish's Dental Care">
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.12 9.77 19.79 19.79 0 01.06 1.14 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 14.92z"/></svg>
+    <span>Call Now</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
